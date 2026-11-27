@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dompet Keluarga — Anggaran Rumah Tangga</title>
+<meta name="description" content="Dompet Keluarga membantu keluarga Indonesia mencatat pemasukan dan pengeluaran, mengatur anggaran tiap kategori, menabung untuk tujuan, dan menghitung sisa gaji — semua tersimpan di perangkat Anda.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">Rp</span>
+      <span class="brand-text"><strong>Dompet Keluarga</strong><small>Anggaran rumah tangga, jelas dan terkendali</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="dashboard">Beranda</a>
+      <a href="#/transaksi" data-nav="transaksi">Transaksi</a>
+      <a href="#/anggaran" data-nav="anggaran">Anggaran</a>
+      <a href="#/tujuan" data-nav="tujuan">Tujuan</a>
+      <a href="#/kalkulator" data-nav="kalkulator">Kalkulator</a>
+      <a href="#/laporan" data-nav="laporan">Laporan</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="app" aria-live="polite">
+  <noscript><p class="notice">Dompet Keluarga membutuhkan JavaScript untuk mencatat dan menghitung anggaran Anda.</p></noscript>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>Dompet Keluarga</strong> — contoh data keluarga Andi &amp; Sari, Jakarta. Semua angka tersimpan di perangkat Anda (localStorage) dan tidak dikirim ke mana pun. <button type="button" class="linklike" id="reset-data">Muat ulang data contoh</button></p>
+    <p class="fineprint">Angka-angka di situs ini adalah contoh untuk keluarga berpenghasilan Rp6.450.000 per bulan. Sesuaikan dengan kondisi keluarga Anda.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
