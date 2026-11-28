@@ -14,7 +14,7 @@
 // Program berjalan dua kali dan kedua jalan harus menulis byte yang sama:
 // tidak ada waktu, angka acak, atau urutan yang bergantung pada mesin.
 
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-frontend.ts';
@@ -46,7 +46,12 @@ function tulisDossier(tujuan) {
 }
 
 // Mulai dari direktori keluaran yang bersih supaya jalan kedua menulis
-// byte yang sama persis dengan jalan pertama.
-rmSync(direktoriKeluaran, { recursive: true, force: true });
+// byte yang sama persis dengan jalan pertama. Jangan pernah hapus
+// direktorinya sendiri: di grader /output adalah mount yang tidak bisa
+// dihapus (rmdir gagal "Device or resource busy") — hapus isinya saja.
+mkdirSync(direktoriKeluaran, { recursive: true });
+for (const nama of readdirSync(direktoriKeluaran)) {
+  rmSync(join(direktoriKeluaran, nama), { recursive: true, force: true });
+}
 salinSitus(direktoriRepo, direktoriKeluaran);
 tulisDossier(direktoriKeluaran);
