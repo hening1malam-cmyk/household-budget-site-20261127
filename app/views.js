@@ -203,7 +203,7 @@ export function renderAnggaran(state) {
     + '<div class="progres-baris"><strong>Terpakai ' + formatRupiah(ring.keluar) + ' dari ' + formatRupiah(totalAng) + '</strong><span>' + pTotal + '%</span></div>'
     + '<div class="progres"><span class="' + kelasProgres(pTotal) + '" style="width:' + Math.min(100, pTotal) + '%"></span></div>'
     + '<p style="margin-top:10px">Sisa anggaran bulan ini: <strong>' + formatRupiah(Math.max(0, totalAng - ring.keluar)) + '</strong>. '
-    + 'Total anggaran ' + formatRupiah(totalAng) + ' disusun dari gaji Rp5.600.000 ditambah jualan online Rp850.000, dikurangi tabungan Rp1.500.000.</p></section>'
+    + 'Total anggaran ' + formatRupiah(totalAng) + ' adalah jumlah batas 7 kategori di bawah ini.</p></section>'
     + '<section class="kartu"><h2>Anggaran per kategori</h2>' + item + '</section>'
     + '<section class="kartu kotak-info"><h3>Cara memakai anggaran</h3><p>Isi batas tiap kategori di awal bulan, lalu catat setiap pengeluaran di halaman Transaksi. '
     + 'Lencana <span class="lencana hampir">Hampir habis</span> muncul saat pemakaian mencapai 80%, dan <span class="lencana lewat">Lewat batas</span> saat melewati 100%. '
